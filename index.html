@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Khmer Lunar Date VBA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #1a73e8; --success: #34a853; --bg: #f8f9fa; }
+        body { font-family: 'Kantumruy Pro', sans-serif; background: var(--bg); display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        
+        .card { background: white; padding: 40px 30px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; max-width: 400px; width: 90%; }
+        h2 { color: var(--primary); margin-bottom: 10px; }
+        p { color: #5f6368; line-height: 1.6; margin-bottom: 30px; }
+        
+        .btn-group { display: flex; flex-direction: column; gap: 12px; }
+        .btn { padding: 15px 25px; border-radius: 10px; font-weight: bold; text-decoration: none; cursor: pointer; transition: 0.3s; border: none; font-family: inherit; }
+        
+        .btn-download { background: var(--success); color: white; }
+        .btn-download:hover { background: #2d8e47; transform: translateY(-2px); }
+        
+        .btn-guide { background: #e8f0fe; color: var(--primary); }
+        .btn-guide:hover { background: #d2e3fc; }
+
+        /* Modal Styles */
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); align-items: center; justify-content: center; }
+        .modal-content { background: white; width: 90%; max-width: 500px; padding: 25px; border-radius: 15px; position: relative; max-height: 80vh; overflow-y: auto; text-align: left; }
+        .close-modal { position: absolute; top: 15px; right: 15px; font-size: 24px; cursor: pointer; color: #999; }
+        
+        .guide-step { margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+        .guide-step img { width: 100%; border-radius: 8px; margin-top: 10px; border: 1px solid #ddd; }
+        .step-num { background: var(--primary); color: white; width: 25px; height: 25px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 12px; margin-right: 8px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div style="font-size: 50px; margin-bottom: 15px;">📊</div>
+    <h2>Khmer Lunar Date VBA</h2>
+    <p>សូមទាញយកឯកសារ Excel Template ខាងក្រោមដើម្បីប្រើប្រាស់រូបមន្តចន្ទគតិខ្មែរ។</p>
+    
+    <div class="btn-group">
+        <a href="KhmerLunarDate_VBA.xltm" download class="btn btn-download">📥 ទាញយកឯកសារ (.xltm)</a>
+        <button onclick="openModal()" class="btn btn-guide">📖 អានការណែនាំជាមុន (សំខាន់)</button>
+    </div>
+</div>
+
+<div id="guideModal" class="modal" onclick="closeModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <h3 style="color: var(--primary); margin-top: 0;">របៀបបើកដំណើរការ (PC Only)</h3>
+        
+        <div class="guide-step">
+            <b><span class="step-num">1</span> បន្ទាប់ពីទាញយក៖</b><br>
+            សូម Right-click លើឯកសារ រួចជ្រើសរើស <b>Properties</b>។
+        </div>
+
+        <div class="guide-step">
+            <b><span class="step-num">2</span> ដោះសោរ (Unblock):</b><br>
+            នៅផ្ទាំង General ផ្នែកខាងក្រោម សូមគ្រីសលើប្រអប់ <b>Unblock</b> រួចចុច OK។
+            <br>
+            
+        </div>
+
+        <div class="guide-step">
+            <b><span class="step-num">3</span> បើកឯកសារ៖</b><br>
+            ពេលបើក Excel ជាលើកដំបូង សូមចុចប៊ូតុង <b>Enable Content</b> នៅរបារពណ៌លឿងខាងលើ។
+        </div>
+
+        <button onclick="closeModal()" class="btn btn-download" style="width: 100%;">យល់ព្រម និងបិទ</button>
+    </div>
+</div>
+
+<script>
+    function openModal() {
+        document.getElementById('guideModal').style.display = 'flex';
+    }
+    function closeModal(e) {
+        document.getElementById('guideModal').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
